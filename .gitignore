@@ -1,0 +1,52 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Sensitive credentials & tokens
+server/gmail_tokens.json
+
+# Backups, live transactional stores, Excel reports & uploaded assets
+backups/
+server/orders.json
+server/orders.backup.json
+server/payment_sessions.json
+server/payment_sessions.backup.json
+server/payment_journal.json
+server/payment_journal.backup.json
+server/used_utrs.json
+server/used_utrs.backup.json
+server/blocked_utrs.json
+server/blocked_utrs.backup.json
+server/settings.json
+server/terms.json
+server/order_telegram_notifications.json
+server/reports/*.xlsx
+server/reports/*.tmp.*
+server/uploads/
+public/uploads/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
